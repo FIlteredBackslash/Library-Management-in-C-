@@ -1,0 +1,1 @@
+/usr/bin/c++ CMakeFiles/library_app.dir/src/main.cpp.o CMakeFiles/library_app.dir/src/Authorization.cpp.o CMakeFiles/library_app.dir/src/Books.cpp.o CMakeFiles/library_app.dir/src/Student_Menu.cpp.o CMakeFiles/library_app.dir/src/Security.cpp.o CMakeFiles/library_app.dir/src/Database.cpp.o CMakeFiles/library_app.dir/src/Librarian_Menu.cpp.o -o library_app 

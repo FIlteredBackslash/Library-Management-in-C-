@@ -1,0 +1,3 @@
+/home/laboratory/Main/Learning cpp project/Library_/build/CMakeFiles/library_app.dir
+/home/laboratory/Main/Learning cpp project/Library_/build/CMakeFiles/edit_cache.dir
+/home/laboratory/Main/Learning cpp project/Library_/build/CMakeFiles/rebuild_cache.dir

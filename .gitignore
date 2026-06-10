@@ -1,0 +1,7 @@
+# Compiled executable
+library_app
+
+#databasefiles
+users_data.txt
+library_data.txt
+
